@@ -1,0 +1,68 @@
+# =========================================================
+# Secrets (never commit)
+# =========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =========================================================
+# OpenTofu / Terraform
+# Keep .terraform.lock.hcl committed (provider version lock)
+# =========================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# =========================================================
+# Docker Compose local overrides (machine-specific settings)
+# =========================================================
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yaml
+docker-compose.override.yml
+
+# =========================================================
+# Python
+# =========================================================
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# =========================================================
+# Data (publish the pipeline, not the data)
+# =========================================================
+/data/
+*.gz
+*.bz2
+
+# =========================================================
+# Power BI (PBIP): local cache holds data, local settings are per machine
+# =========================================================
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# =========================================================
+# Logs
+# =========================================================
+*.log
+
+# =========================================================
+# Windows
+# =========================================================
+Thumbs.db
+desktop.ini
