@@ -66,3 +66,8 @@ dist/
 # =========================================================
 Thumbs.db
 desktop.ini
+
+# =========================================================
+# Editor (local settings; recommended settings are documented in the README)
+# =========================================================
+.vscode/
