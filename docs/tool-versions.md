@@ -13,6 +13,7 @@ Last updated: 2026-12-31 (Stage 0)
 | Git | 2.45.2 | |
 | GitHub CLI | 2.108.0 | |
 | OpenTofu | 1.13.14 | Pinned in code with `required_version` |
+| AWS CLI | 2.44.11 | Signs in with `aws login` (temporary credentials, no access keys) |
 | Docker Desktop | 4.103.0 | Engine 29.10.2, Compose v5.8.1, WSL 2 backend |
 | WSL | 3.0.5 | |
 | PowerShell | 5.1 | |
