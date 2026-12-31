@@ -1,0 +1,15 @@
+# Development environment for the laptop venv (Python 3.12).
+# Top-level packages only; exact versions are locked in requirements-dev.txt.
+# Regenerate the lock with: pip-compile --strip-extras requirements-dev.in
+
+# Dependency locking
+pip-tools
+
+# Testing
+pytest
+
+# Linting and formatting
+ruff
+
+# Load .env files in local scripts
+python-dotenv
