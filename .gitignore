@@ -71,3 +71,8 @@ desktop.ini
 # Editor (local settings; recommended settings are documented in the README)
 # =========================================================
 .vscode/
+
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
